@@ -29,6 +29,7 @@ const TERMINAL_ROWS: TerminalRow[] = [
   { label: '● Notifying systemd...', status: 'ok', text: 'OK' },
 ];
 
+/* Hero copy: keep the voice plainspoken and operator-first; highlight problem, ambition, and how to engage. */
 const HeroSection: React.FC = () => {
   return (
     <div className="lc-hero-inner">
@@ -38,9 +39,9 @@ const HeroSection: React.FC = () => {
           One key management layer for LUKS and ZFS that operators can read.
         </h1>
         <p className="lc-hero-tagline">
-          LockChain unifies encrypted storage unlocks under a single policy engine — LUKS volumes
-          and ZFS datasets, USB key workflows, systemd integration — explicit behaviour driven by
-          config, not scattered shell fragments.
+          LockChain pairs modern Rust tooling with a transparent policy engine so you can unlock
+          encrypted drives at early boot — LUKS volumes and ZFS datasets, USB key workflows,
+          systemd integration — without losing observability or control.
         </p>
 
         <div className="lc-hero-actions">

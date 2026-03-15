@@ -14,7 +14,7 @@ const ArchitectureSection: React.FC = () => {
           <p className="lc-card-body">
             The ZFS provider orchestrates unlock attempts against the host&apos;s native{' '}
             <code>zfs</code>/<code>zpool</code> binaries. Exit codes and output are mapped into
-            stable, testable behaviour — no ad‑hoc parsing.
+            stable, testable behaviour — no ad-hoc parsing, no guessing games.
           </p>
         </article>
 
@@ -40,8 +40,8 @@ const ArchitectureSection: React.FC = () => {
           <h3 className="lc-card-title">Fallback &amp; observability</h3>
           <p className="lc-card-body">
             Fallback behaviour — passphrase prompts via <code>systemd-ask-password</code>, retry
-            budgets, backoff — is explicit configuration. Structured error codes and a health
-            responder make LockChain pluggable into logging and alerting pipelines.
+            budgets, backoff and jitter — is explicit configuration. Structured error codes make
+            LockChain pluggable into logging and alerting pipelines.
           </p>
         </article>
       </div>

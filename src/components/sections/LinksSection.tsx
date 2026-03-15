@@ -15,6 +15,7 @@ const BookIcon = () => (
 
 const LinksSection: React.FC = () => {
   return (
+    /* This section pushes readers to source-of-truth docs; keep the framing humble and action oriented. */
     <Section
       kicker="Dig deeper"
       title="This site is the front door, not the source of truth."
@@ -22,6 +23,7 @@ const LinksSection: React.FC = () => {
     >
       <div className="lc-grid lc-grid--2">
         <article className="lc-card">
+          {/* Card #1: emphasize README as the canonical narrative and quickstart. */}
           <h3 className="lc-card-title">Repository &amp; README</h3>
           <p className="lc-card-body">
             The README walks through the system overview, quick start guide, configuration blueprint and console
@@ -40,6 +42,7 @@ const LinksSection: React.FC = () => {
         </article>
 
         <article className="lc-card">
+          {/* Card #2: focus on decisions and deeper documentation for evaluators. */}
           <h3 className="lc-card-title">Docs &amp; decisions</h3>
           <p className="lc-card-body">
             The `docs/` tree and ADRs cover architecture, security considerations and design decisions behind the

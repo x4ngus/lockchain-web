@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 
+// Nav labels should stay short and map to on-page sections for scanning.
 const NAV_ITEMS = [
   { label: 'Overview', href: '#overview' },
   { label: 'Architecture', href: '#architecture' },

@@ -28,24 +28,6 @@ const RoadmapSection: React.FC = () => {
         </article>
 
         <article className="lc-card">
-          <h3 className="lc-card-title">Docs &amp; runbooks</h3>
-          <p className="lc-card-body">
-            Troubleshooting guides for degraded pools, broken hardware, and misconfigured datasets
-            are on the list. Install guides covering both LUKS and ZFS targets, day-two operations,
-            and a security operations guide tied to the existing threat model.
-          </p>
-        </article>
-
-        <article className="lc-card">
-          <h3 className="lc-card-title">Threat model &amp; hardening</h3>
-          <p className="lc-card-body">
-            A formal threat model and attack surface document will spell out assumptions, non-goals
-            and recommended hardening measures for both LUKS and ZFS unlock paths, so teams can map
-            LockChain onto their own controls.
-          </p>
-        </article>
-
-        <article className="lc-card">
           <h3 className="lc-card-title">UI &amp; operator experience</h3>
           <p className="lc-card-body">
             A keyboard-first control deck (<code>lockchain-ui</code>) is being wired into the same
@@ -55,9 +37,27 @@ const RoadmapSection: React.FC = () => {
         </article>
 
         <article className="lc-card">
+          <h3 className="lc-card-title">Docs &amp; runbooks</h3>
+          <p className="lc-card-body">
+            Troubleshooting guides for degraded pools, broken hardware and misconfigured datasets
+            are on the list — covering both LUKS and ZFS targets, day-two operations, and a
+            security operations guide tied to the existing threat model.
+          </p>
+        </article>
+
+        <article className="lc-card">
+          <h3 className="lc-card-title">Threat model &amp; hardening</h3>
+          <p className="lc-card-body">
+            A formal threat model and attack surface document will spell out assumptions, non-goals
+            and recommended hardening measures for both unlock paths, so teams can map LockChain
+            onto their own controls and be fully informed before adopting it.
+          </p>
+        </article>
+
+        <article className="lc-card">
           <h3 className="lc-card-title">Edge cases &amp; telemetry</h3>
           <p className="lc-card-body">
-            Additional test suites for unusual ZFS layouts, LUKS edge cases, optional telemetry
+            Additional test suites for unusual ZFS layouts and LUKS edge cases, optional telemetry
             with pluggable sinks, and performance profiling helpers are all under consideration as
             the user base grows.
           </p>

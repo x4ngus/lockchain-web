@@ -23,7 +23,7 @@ const OverviewSection: React.FC = () => {
           <h3 className="lc-card-title">Same rules, many faces</h3>
           <p className="lc-card-body">
             CLI, daemon, TUI and USB watcher all route through the same engine. Whether you&apos;re
-            on a console, in logs or in a terminal UI, you&apos;re looking at the same story.
+            on a console, in logs or via the control deck, you&apos;re looking at the same workflow logic.
           </p>
         </article>
 
