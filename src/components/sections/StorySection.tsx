@@ -5,8 +5,8 @@ const StorySection: React.FC = () => {
   return (
     <Section
       kicker="Story"
-      title="Why bother with yet another ZFS helper?"
-      body="Because encrypted storage is only useful if people can live with it day to day. LockChain leans into that tension instead of pretending it doesn’t exist."
+      title="Why bother with yet another crypto helper?"
+      body="Because encrypted storage is only useful if operators can live with it day to day. LockChain leans into that tension — for both LUKS and ZFS — instead of pretending it doesn’t exist."
     >
       <div className="lc-grid lc-grid--2">
         <article className="lc-card">

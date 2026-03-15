@@ -24,11 +24,11 @@ const Navbar: React.FC = () => {
   return (
     <header className="lc-navbar">
       <div className="lc-container lc-navbar-inner">
-        <a href="#top" onClick={close} aria-label="LockChain ZFS home" className="lc-navbar-brand">
+        <a href="#top" onClick={close} aria-label="LockChain home" className="lc-navbar-brand">
           <div className="lc-logo-mark">LC</div>
           <div className="lc-navbar-title">
-            <span className="lc-navbar-title-main">LockChain ZFS</span>
-            <span className="lc-navbar-title-sub">Encrypted storage, early boot clarity</span>
+            <span className="lc-navbar-title-main">LockChain</span>
+            <span className="lc-navbar-title-sub">Unified LUKS &amp; ZFS key management</span>
           </div>
         </a>
 
@@ -56,7 +56,7 @@ const Navbar: React.FC = () => {
 
             <div className="lc-navbar-cta">
               <a
-                href="https://github.com/x4ngus/lockchain-zfs"
+                href="https://github.com/x4ngus/lockchain"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lc-btn lc-btn--ghost"

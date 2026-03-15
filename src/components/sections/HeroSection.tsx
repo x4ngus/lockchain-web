@@ -13,28 +13,44 @@ const Shield = () => (
   </svg>
 );
 
+type Status = 'ok' | 'warn' | 'info';
+
+interface TerminalRow {
+  label: string;
+  status: Status;
+  text: string;
+}
+
+const TERMINAL_ROWS: TerminalRow[] = [
+  { label: '● Detecting USB key...', status: 'ok', text: 'FOUND' },
+  { label: '● Verifying key checksum...', status: 'ok', text: 'OK' },
+  { label: '● ZFS: unlocking tank/data', status: 'ok', text: 'OPEN' },
+  { label: '● LUKS: opening sda2_crypt', status: 'warn', text: 'SCAFFOLDED' },
+  { label: '● Notifying systemd...', status: 'ok', text: 'OK' },
+];
+
 const HeroSection: React.FC = () => {
   return (
     <div className="lc-hero-inner">
       <div className="lc-hero-copy">
-        <div className="lc-hero-kicker">Rust · ZFS · Early boot</div>
+        <div className="lc-hero-kicker">Rust · LUKS · ZFS · Early boot</div>
         <h1 className="lc-hero-title">
-          A security chain for encrypted ZFS that operators can actually read.
+          One key management layer for LUKS and ZFS that operators can read.
         </h1>
         <p className="lc-hero-tagline">
-          LockChain ZFS pairs Rust-first tooling with a transparent policy engine so you can unlock encrypted
-          pools during early boot without losing observability or control. Designed to match the austere style
-          of the upstream project, but with a calmer interface built for long nights in the lab.
+          LockChain unifies encrypted storage unlocks under a single policy engine — LUKS volumes
+          and ZFS datasets, USB key workflows, systemd integration — explicit behaviour driven by
+          config, not scattered shell fragments.
         </p>
 
         <div className="lc-hero-actions">
           <a
-            href="https://github.com/x4ngus/lockchain-zfs"
+            href="https://github.com/x4ngus/lockchain"
             className="lc-btn lc-btn--primary"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <ArrowRight /> View project on GitHub
+            <ArrowRight /> View on GitHub
           </a>
           <a href="#overview" className="lc-btn lc-btn--ghost">
             <Shield /> Explore the idea
@@ -43,22 +59,40 @@ const HeroSection: React.FC = () => {
 
         <div className="lc-hero-meta">
           <span className="lc-badge">Rust 2021</span>
-          <span className="lc-badge">Encrypted ZFS</span>
-          <span className="lc-badge">CLI · Daemon · USB watcher · TUI</span>
+          <span className="lc-badge">LUKS + ZFS</span>
+          <span className="lc-badge">CLI · Daemon · USB · TUI</span>
+          <span className="lc-badge">v0.2.1-alpha</span>
         </div>
       </div>
 
       <div className="lc-hero-visual">
-        <div className="lc-hero-card">
-          <div className="lc-pill">
-            <Shield /> Policy-first flow
+        <div className="lc-terminal">
+          <div className="lc-terminal-header">
+            <span className="lc-terminal-dot lc-terminal-dot--red" />
+            <span className="lc-terminal-dot lc-terminal-dot--yellow" />
+            <span className="lc-terminal-dot lc-terminal-dot--green" />
+            <span className="lc-terminal-title">lockchain unlock — early-boot</span>
           </div>
-          <strong>What problem is LockChain trying to solve?</strong>
-          <p style={{ margin: 0 }}>
-            Encrypted storage is good. Wrestling with it at 03:00 on a degraded host is not. LockChain&apos;s
-            ambition is a single, explicit workflow for unlocking encrypted ZFS datasets at early boot –
-            visible to operators, friendly to automation, and honest about the trade-offs.
-          </p>
+          <div className="lc-terminal-body">
+            <div className="lc-terminal-line">
+              <span className="lc-terminal-prompt">$</span>
+              <span className="lc-terminal-cmd">lockchain unlock --policy usb-key-primary</span>
+            </div>
+            <div className="lc-terminal-divider" />
+            {TERMINAL_ROWS.map((row) => (
+              <div key={row.label} className="lc-terminal-out">
+                <span className="lc-terminal-label">{row.label}</span>
+                <span className={`lc-terminal-status lc-terminal-status--${row.status}`}>
+                  [{row.text}]
+                </span>
+              </div>
+            ))}
+            <div className="lc-terminal-divider" />
+            <div className="lc-terminal-footer">
+              <span>policy: <span className="lc-terminal-footer-tag">usb-key-primary</span></span>
+              <span className="lc-terminal-footer-tag">v0.2.1-alpha</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
