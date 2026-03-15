@@ -31,7 +31,7 @@ const LinksSection: React.FC = () => {
           </p>
           <div style={{ marginTop: '0.8rem' }}>
             <a
-              href="https://github.com/x4ngus/lockchain-zfs"
+              href="https://github.com/x4ngus/lockchain"
               className="lc-btn lc-btn--primary"
               target="_blank"
               rel="noopener noreferrer"
@@ -50,7 +50,7 @@ const LinksSection: React.FC = () => {
           </p>
           <div style={{ marginTop: '0.8rem', display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
             <a
-              href="https://github.com/x4ngus/lockchain-zfs/tree/main/docs"
+              href="https://github.com/x4ngus/lockchain/tree/main/docs"
               className="lc-btn lc-btn--ghost"
               target="_blank"
               rel="noopener noreferrer"
@@ -58,7 +58,7 @@ const LinksSection: React.FC = () => {
               <BookIcon /> Browse docs
             </a>
             <a
-              href="https://github.com/x4ngus/lockchain-zfs/tree/main/docs/adr"
+              href="https://github.com/x4ngus/lockchain/tree/main/docs/adr"
               className="lc-btn lc-btn--ghost"
               target="_blank"
               rel="noopener noreferrer"

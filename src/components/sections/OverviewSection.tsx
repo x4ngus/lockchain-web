@@ -5,31 +5,34 @@ const OverviewSection: React.FC = () => {
   return (
     <Section
       kicker="Overview"
-      title="One workflow, flexible encryption protocols."
-      body="LockChain routes unlock logic through a single policy engine. CLI, daemon, USB watcher and control deck UI are all different viewpoints on the same platform."
+      title="One workflow, two encryption layers."
+      body="LockChain routes unlock logic through a single policy engine. LUKS volumes and ZFS datasets share the same configuration model, USB key workflow, and operator surfaces."
     >
       <div className="lc-grid lc-grid--3">
         <article className="lc-card">
-          <h3 className="lc-card-title">Keep your files safeguarded</h3>
+          <div className="lc-card-tag">Objective</div>
+          <h3 className="lc-card-title">Unified LUKS &amp; ZFS unlocks</h3>
           <p className="lc-card-body">
-            The project&apos;s goal is to provide unique unlock workflow for encrypted datasets.
-            Creating ideal key-based security mechanisms for protected file systems.
+            A single unlock workflow for both LUKS volumes and ZFS datasets, where behaviour is
+            driven by a common policy file rather than per-type shell fragments.
           </p>
         </article>
 
         <article className="lc-card">
+          <div className="lc-card-tag">Surfaces</div>
           <h3 className="lc-card-title">Same rules, many faces</h3>
           <p className="lc-card-body">
-            CLI, daemon, UI and USB watcher all route through the same engine. Whether you&apos;re
-            on a console, in logs or via UI, you&apos;re looking at the same workflow logic.
+            CLI, daemon, TUI and USB watcher all route through the same engine. Whether you&apos;re
+            on a console, in logs or via the control deck, you&apos;re looking at the same workflow logic.
           </p>
         </article>
 
         <article className="lc-card">
+          <div className="lc-card-tag">Posture</div>
           <h3 className="lc-card-title">Comfort without complacency</h3>
           <p className="lc-card-body">
-            LockChain aims to improve upon the native ZFS encryption protocols 
-            without trivialising your security posture or hiding what happens at boot.
+            LockChain improves the day-to-day of encrypted storage without trivialising your
+            security posture or hiding what happens at boot. Trade-offs are explicit, not hidden.
           </p>
         </article>
       </div>
